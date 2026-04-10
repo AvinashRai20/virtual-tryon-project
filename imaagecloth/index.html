@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloth Changer - Virtual Try-On</title>
+    <link rel="stylesheet" href="/static/index.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>👗 Cloth Changer - Virtual Try-On</h1>
+            <p>Select clothes and models to preview outfit combinations</p>
+        </div>
+
+        <div class="main-content">
+            <!-- Left Section - Clothes Selection -->
+            <div class="section clothes-section">
+                <h2>Select Clothes</h2>
+                <p class="section-subtitle">Choose an outfit item</p>
+
+                <div class="clothes-gallery" id="clothesGallery">
+                    <!-- Clothes will be loaded here -->
+                </div>
+
+                <div class="selected-info" id="selectedClothInfo">
+                    <p>No clothes selected yet</p>
+                </div>
+            </div>
+
+            <!-- Middle Section - Output/Preview -->
+            <div class="section preview-section">
+                <h2>Preview Output</h2>
+                <p class="section-subtitle">Result will appear here</p>
+
+                <div class="preview-container" id="previewContainer">
+                    <div class="placeholder">
+                        <p>📸 Your preview will appear here</p>
+                        <p>Select clothes and model, then click Generate</p>
+                    </div>
+                </div>
+
+                <button class="btn btn-process" id="processBtn">
+                    🚀 Generate Preview
+                </button>
+
+                <div class="loading" id="loading" style="display:none;">
+                    <div class="spinner"></div>
+                    <p>Processing your request...</p>
+                </div>
+            </div>
+
+            <!-- Right Section - Models Selection -->
+            <div class="section models-section">
+                <h2>Select Model</h2>
+                <p class="section-subtitle">Choose a model to try on</p>
+
+                <div class="models-gallery" id="modelsGallery">
+                    <!-- Models will be loaded here -->
+                </div>
+
+                <div class="selected-info" id="selectedModelInfo">
+                    <p>No model selected yet</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>&copy; 2026 Cloth Changer - Virtual Try-On | Powered by Python & AI</p>
+        </div>
+    </div>
+
+    <script src="static/script.js"></script>
+</body>
+
+</html>
